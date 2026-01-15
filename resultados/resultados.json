@@ -1,0 +1,89 @@
+{
+    "modelo_ols": {
+        "R²": 0.02141,
+        "R² Ajustado": 0.0148,
+        "F-estatística": 3.23766,
+        "P-valor (F)": 0.04065012,
+        "Durbin-Watson": 0.4426,
+        "AIC": 1974.46422,
+        "BIC": 1985.56555
+    },
+    "coeficientes_ols": {
+        "const": 22.10935,
+        "precip_lag1": -0.02202,
+        "tendencia": -0.00229
+    },
+    "p_valores_ols": {
+        "const": 0.0,
+        "precip_lag1": 0.01305,
+        "tendencia": 0.60144
+    },
+    "regularizacao": {
+        "Ridge_alpha": 10000.0,
+        "Ridge_score": 0.00136,
+        "LASSO_alpha": 0.941817,
+        "LASSO_score": 0.0
+    },
+    "testes_estacionariedade": {
+        "ADF_RS": {
+            "estatistica": -3.25838,
+            "p_valor": 0.01684,
+            "estacionaria": "True"
+        },
+        "ADF_SC": {
+            "estatistica": -4.01928,
+            "p_valor": 0.00131,
+            "estacionaria": "True"
+        },
+        "ADF_PR": {
+            "estatistica": -3.52557,
+            "p_valor": 0.00735,
+            "estacionaria": "True"
+        }
+    },
+    "risco_climatico": {
+        "RS": {
+            "indice_risco": 0.3698,
+            "classificacao": "moderado",
+            "componentes": {
+                "perigo": 0.55,
+                "exposicao": 0.48,
+                "vulnerabilidade": 0.42,
+                "capacidade_adaptativa": 0.65,
+                "vulnerabilidade_ajustada": 0.095
+            }
+        },
+        "SC": {
+            "indice_risco": 0.2835,
+            "classificacao": "moderado",
+            "componentes": {
+                "perigo": 0.45,
+                "exposicao": 0.42,
+                "vulnerabilidade": 0.35,
+                "capacidade_adaptativa": 0.72,
+                "vulnerabilidade_ajustada": 0
+            }
+        },
+        "PR": {
+            "indice_risco": 0.3415,
+            "classificacao": "moderado",
+            "componentes": {
+                "perigo": 0.5,
+                "exposicao": 0.45,
+                "vulnerabilidade": 0.4,
+                "capacidade_adaptativa": 0.62,
+                "vulnerabilidade_ajustada": 0.09
+            }
+        }
+    },
+    "vulnerabilidade": {
+        "RS": 0.168,
+        "SC": 0.1195,
+        "PR": 0.177
+    },
+    "projecoes_2050": {
+        "RS": 0.495,
+        "SC": 0.418,
+        "PR": 0.462
+    }
+}

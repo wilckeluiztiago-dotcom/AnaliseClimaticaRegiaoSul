@@ -1,0 +1,93 @@
+======================================================================
+MODELO DE IMPACTO CLIMÁTICO ECONÔMICO - SUL DO BRASIL
+Autor: Luiz Tiago Wilcke - Estudante de Estatística
+Data: 2026-01-15 13:47:02
+======================================================================
+
+--------------------------------------------------
+MODELO ECONOMÉTRICO PRINCIPAL (OLS)
+--------------------------------------------------
+Modelo: Temperatura = β₀ + β₁·Precipitação_t₋₁ + β₂·Tendência + ε
+
+  R²: 0.02141
+  R² Ajustado: 0.0148
+  F-estatística: 3.23766
+  P-valor (F): 0.04065012
+  Durbin-Watson: 0.4426
+  AIC: 1974.46422
+  BIC: 1985.56555
+
+Coeficientes Estimados:
+  const: 22.10935 (p-valor: 0.00000)
+  precip_lag1: -0.02202 (p-valor: 0.01305)
+  tendencia: -0.00229 (p-valor: 0.60144)
+
+--------------------------------------------------
+MODELOS DE REGULARIZAÇÃO
+--------------------------------------------------
+  Ridge_alpha: 10000.0
+  Ridge_score: 0.00136
+  LASSO_alpha: 0.941817
+  LASSO_score: 0.0
+
+--------------------------------------------------
+TESTES DE ESTACIONARIEDADE (ADF)
+--------------------------------------------------
+  ADF_RS:
+    estatistica: -3.25838
+    p_valor: 0.01684
+    estacionaria: True
+  ADF_SC:
+    estatistica: -4.01928
+    p_valor: 0.00131
+    estacionaria: True
+  ADF_PR:
+    estatistica: -3.52557
+    p_valor: 0.00735
+    estacionaria: True
+
+--------------------------------------------------
+ÍNDICES DE RISCO CLIMÁTICO
+--------------------------------------------------
+  RS:
+    Índice de Risco: 0.36980
+    Classificação: moderado
+    perigo: 0.55000
+    exposicao: 0.48000
+    vulnerabilidade: 0.42000
+    capacidade_adaptativa: 0.65000
+    vulnerabilidade_ajustada: 0.09500
+  SC:
+    Índice de Risco: 0.28350
+    Classificação: moderado
+    perigo: 0.45000
+    exposicao: 0.42000
+    vulnerabilidade: 0.35000
+    capacidade_adaptativa: 0.72000
+    vulnerabilidade_ajustada: 0.00000
+  PR:
+    Índice de Risco: 0.34150
+    Classificação: moderado
+    perigo: 0.50000
+    exposicao: 0.45000
+    vulnerabilidade: 0.40000
+    capacidade_adaptativa: 0.62000
+    vulnerabilidade_ajustada: 0.09000
+
+--------------------------------------------------
+PROJEÇÕES CLIMÁTICAS (2050)
+--------------------------------------------------
+  RS:
+    RCP2.6: 0.47250
+    RCP4.5: 0.49500
+    RCP8.5: 0.51750
+  SC:
+    RCP2.6: 0.39900
+    RCP4.5: 0.41800
+    RCP8.5: 0.43700
+  PR:
+    RCP2.6: 0.44100
+    RCP4.5: 0.46200
+    RCP8.5: 0.48300
+
+======================================================================
